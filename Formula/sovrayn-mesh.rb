@@ -1,9 +1,9 @@
 class SovraynMesh < Formula
   desc "Private, self-hosted, OpenAI-compatible LLM mesh across your own machines"
   homepage "https://github.com/danlex/sovrayn-mesh"
-  url "https://github.com/danlex/homebrew-tap/releases/download/v0.82.1/sovrayn-mesh-0.82.1-darwin-arm64.tar.gz"
-  version "0.82.1"
-  sha256 "e88997366c2b489c84292887d7660c80548579dbaa11119725d807f4d556fa3a"
+  url "https://github.com/danlex/homebrew-tap/releases/download/v0.83.0/sovrayn-mesh-0.83.0-darwin-arm64.tar.gz"
+  version "0.83.0"
+  sha256 "9c4bd44aba33055a50f83d0024696f7e8b80a35e64327e2ed0810ea3f61f649f"
 
   depends_on arch: :arm64
   depends_on :macos
