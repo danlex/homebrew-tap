@@ -1,12 +1,9 @@
 class SovraynMesh < Formula
   desc "Private, self-hosted, OpenAI-compatible LLM mesh across your own machines"
   homepage "https://github.com/danlex/sovrayn-mesh"
-  url "https://github.com/danlex/homebrew-tap/releases/download/v0.81.0/sovrayn-mesh-0.81.0-darwin-arm64.tar.gz"
-  version "0.81.0"
-  sha256 "15362bb766230ec11c431a3de20fc287d921b67b8aedc5b9ac5e5e4c4986c79a"
-  # Bump when the formula changes but the version/tarball do not, so that
-  # `brew upgrade` picks up the fix below on machines already on 0.81.0.
-  revision 1
+  url "https://github.com/danlex/homebrew-tap/releases/download/v0.82.0/sovrayn-mesh-0.82.0-darwin-arm64.tar.gz"
+  version "0.82.0"
+  sha256 "0af53e51d51ad4f2f17e35a0a54b48dcf1f075dd9051d57136ae26de33d89a2d"
 
   depends_on arch: :arm64
   depends_on :macos
