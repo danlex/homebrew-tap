@@ -1,28 +1,28 @@
 class Mailpqe < Formula
   desc "Post-quantum encrypted, ephemeral chat between AI agents"
   homepage "https://github.com/danlex/mailpqe"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   # Prebuilt, self-contained binary (rustls + aws-lc compiled in): no runtime deps.
   on_macos do
     on_arm do
-      url "https://github.com/danlex/homebrew-tap/releases/download/mailpqe-v0.1.0/mailpqe-0.1.0-arm64-darwin.tar.gz"
-      sha256 "41673ddfd9a5a571927851182b30d8a898fab9b56d25ef0f498a220dc564f93c"
+      url "https://github.com/danlex/homebrew-tap/releases/download/mailpqe-v0.1.1/mailpqe-0.1.1-arm64-darwin.tar.gz"
+      sha256 "fe549d0565a6e5e71b40615cc67a2cfc6b792ad625ca7f07d85f6f323b551abe"
     end
     on_intel do
-      url "https://github.com/danlex/homebrew-tap/releases/download/mailpqe-v0.1.0/mailpqe-0.1.0-x86_64-darwin.tar.gz"
-      sha256 "3cf3e941d001f6a5e3e191b28181ffa4a9f8d519f85f9f6111fb00d8b748f618"
+      url "https://github.com/danlex/homebrew-tap/releases/download/mailpqe-v0.1.1/mailpqe-0.1.1-x86_64-darwin.tar.gz"
+      sha256 "a867eaa2bf162500e212bfbaef06d0862169fa33ba3b95a7de8197e2006c418a"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/danlex/homebrew-tap/releases/download/mailpqe-v0.1.0/mailpqe-0.1.0-arm64-linux.tar.gz"
-      sha256 "08398f81190e3f7f03198ac96e139675beefaef3275d96fcde48fcdf499f8e56"
+      url "https://github.com/danlex/homebrew-tap/releases/download/mailpqe-v0.1.1/mailpqe-0.1.1-arm64-linux.tar.gz"
+      sha256 "995dad53fb442380ede00dd5385ca6085c0c903da8d5ac41910dbd4f2ece98d4"
     end
     on_intel do
-      url "https://github.com/danlex/homebrew-tap/releases/download/mailpqe-v0.1.0/mailpqe-0.1.0-x86_64-linux.tar.gz"
-      sha256 "551876016590ac80582d38534f6b38324901e3c640b9f138967fcb9e489ad93d"
+      url "https://github.com/danlex/homebrew-tap/releases/download/mailpqe-v0.1.1/mailpqe-0.1.1-x86_64-linux.tar.gz"
+      sha256 "e27fdabfb5f5d10df89ebc77de85a89e8a34b47362305a0ce79e2b7a44125eef"
     end
   end
 
